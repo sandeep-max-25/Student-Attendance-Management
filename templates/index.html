@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        Attendance
+    </div>
+
+    <div class="menu">
+
+        <a href="/">Dashboard</a>
+
+        <a href="/add_student">Add Student</a>
+
+        <a href="/students">Students</a>
+
+        <a href="/mark_attendance">Mark Attendance</a>
+
+        <a href="/attendance_report">Attendance Report</a>
+
+        <a href="/logout">Logout</a>
+
+    </div>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <div>
+
+            <h1>Dashboard</h1>
+
+            <p>Welcome back, Admin!</p>
+
+        </div>
+
+        <div class="admin">
+
+            Admin
+
+        </div>
+
+    </div>
+
+    <!-- Cards -->
+
+    <div class="cards">
+
+        <div class="card blue">
+
+            <h3>Total Students</h3>
+
+            <p>{{ total_students }}</p>
+
+        </div>
+
+        <div class="card green">
+
+            <h3>Present Today</h3>
+
+            <p>{{ present_students }}</p>
+
+        </div>
+
+        <div class="card red">
+
+            <h3>Absent Today</h3>
+
+            <p>{{ absent_students }}</p>
+
+        </div>
+
+    </div>
+
+   
+
+    <!-- Actions -->
+
+    <div class="actions">
+
+        <div class="action-box">
+
+            <h2>Add Student</h2>
+
+            <p>Add new students to system</p>
+
+            <a href="/add_student"
+               class="action-btn purple">
+
+                Open
+
+            </a>
+
+        </div>
+
+        <div class="action-box">
+
+            <h2>Students</h2>
+
+            <p>View all students</p>
+
+            <a href="/students"
+               class="action-btn blue-btn">
+
+                Open
+
+            </a>
+
+        </div>
+
+        <div class="action-box">
+
+            <h2>Mark Attendance</h2>
+
+            <p>Mark attendance today</p>
+
+            <a href="/mark_attendance"
+               class="action-btn orange">
+
+                Open
+
+            </a>
+
+        </div>
+
+        <div class="action-box">
+
+            <h2>Attendance Report</h2>
+
+            <p>View attendance reports</p>
+
+            <a href="/attendance_report"
+               class="action-btn green-btn">
+
+                Open
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
